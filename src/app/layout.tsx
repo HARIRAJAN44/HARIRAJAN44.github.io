@@ -1,29 +1,62 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Inter, JetBrains_Mono, Space_Grotesk } from "next/font/google";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+const inter = Inter({
   subsets: ["latin"],
+  weight: ["300", "400", "500", "600", "700"],
+  variable: "--font-inter",
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
+const spaceGrotesk = Space_Grotesk({
   subsets: ["latin"],
+  weight: ["500", "600", "700"],
+  variable: "--font-space-grotesk",
+});
+
+const jetbrainsMono = JetBrains_Mono({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700", "800"],
+  variable: "--font-jetbrains-mono",
 });
 
 export const metadata: Metadata = {
-  title: "Hari Rajan Portfolio",
-  description: "Personal portfolio of Hari Rajan N, Python Programmer & Backend Web Developer.",
+  title: "Hari Rajan N — Python Programmer & Backend Web Developer | The Portfolio Console",
+  description:
+    "Hari Rajan N — Python Programmer, Backend Web Developer, and B.E. CSE Student (IFET College of Engineering). Building RESTful APIs, full-stack web & mobile apps, and AI/ML systems.",
+  keywords: [
+    "Hari Rajan N",
+    "Python Programmer",
+    "Backend Web Developer",
+    "React",
+    "Django",
+    "MySQL",
+    "PHP",
+    "React Native",
+    "Flutter",
+    "Deep Learning",
+    "IFET College of Engineering",
+    "Pondicherry",
+  ],
+  authors: [{ name: "Hari Rajan N" }],
+  openGraph: {
+    title: "Hari Rajan N — Python Programmer & Backend Web Developer | The Portfolio Console",
+    description:
+      "Interactive retro-futuristic portfolio console. Python Programmer & Backend Web Developer building REST APIs, full-stack apps, and AI/ML systems.",
+    type: "website",
+  },
 };
 
-export default function RootLayout({ children }: LayoutProps<"/">) {
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
   return (
-    <html
-      lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased dark`}
-    >
-      <body className="min-h-full flex flex-col">{children}</body>
+    <html lang="en">
+      <body className={`${inter.variable} ${spaceGrotesk.variable} ${jetbrainsMono.variable}`}>
+        {children}
+      </body>
     </html>
   );
 }
