@@ -69,7 +69,7 @@ export function Hero() {
                 View Projects
               </Link>
               <a 
-                href="/resume.pdf" 
+                href={process.env.NEXT_PUBLIC_RESUME_URL}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="pb-1 border-b border-border text-muted-foreground hover:text-foreground hover:border-foreground transition-colors"

@@ -542,7 +542,7 @@ export default function HomePage() {
           &#x1F441; Preview Resume
         </button>
         <a
-          href="/resume.pdf"
+          href={process.env.NEXT_PUBLIC_RESUME_URL}
           download="Hari_Rajan_N_Resume.pdf"
           onClick={() => setMobOpen(false)}
           style={{ color: "var(--text-muted)", fontSize: "0.88rem" }}
@@ -670,7 +670,7 @@ export default function HomePage() {
                   </svg>
                   Preview Resume
                 </button>
-                <a href="/resume.pdf" target="_blank" download="Hari_Rajan_N_Resume.pdf" className="btn-o" title="Download Hari Rajan N Resume (PDF)">
+                <a href={process.env.NEXT_PUBLIC_RESUME_URL} target="_blank" download="Hari_Rajan_N_Resume.pdf" className="btn-o" title="Download Hari Rajan N Resume (PDF)">
                   <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
                     <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
                     <polyline points="14 2 14 8 20 8" />
@@ -1589,7 +1589,7 @@ export default function HomePage() {
                 </svg>
                 Preview My Resume
               </button>
-              <a href="/resume.pdf" target="_blank" download="Hari_Rajan_N_Resume.pdf" className="btn-o">
+              <a href={process.env.NEXT_PUBLIC_RESUME_URL} target="_blank" download="Hari_Rajan_N_Resume.pdf" className="btn-o">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
                   <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
                   <polyline points="14 2 14 8 20 8" />
@@ -1663,7 +1663,7 @@ export default function HomePage() {
                 </div>
                 <div>
                   <div className="citem-label">Official Resume</div>
-                  <a href="/resume.pdf" target="_blank" download="Hari_Rajan_N_Resume.pdf" className="citem-val" style={{ color: "var(--accent)", textDecoration: "none", fontWeight: 700 }}>
+                  <a href={process.env.NEXT_PUBLIC_RESUME_URL} target="_blank" download="Hari_Rajan_N_Resume.pdf" className="citem-val" style={{ color: "var(--accent)", textDecoration: "none", fontWeight: 700 }}>
                     Download Hari_Rajan_N_Resume.pdf &darr;
                   </a>
                 </div>
@@ -1749,7 +1749,7 @@ export default function HomePage() {
               <span className="resume-modal-sub">Python Programmer &amp; Backend Web Developer &bull; B.E. CSE</span>
             </div>
             <div className="resume-modal-actions">
-              <a href="/resume.pdf" target="_blank" rel="noopener noreferrer" className="rm-btn rm-btn-secondary" title="Open in New Tab">
+              <a href={process.env.NEXT_PUBLIC_RESUME_URL} target="_blank" rel="noopener noreferrer" className="rm-btn rm-btn-secondary" title="Open in New Tab">
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2">
                   <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
                   <polyline points="15 3 21 3 21 9" />
@@ -1757,7 +1757,7 @@ export default function HomePage() {
                 </svg>
                 <span>Open Fullscreen</span>
               </a>
-              <a href="/resume.pdf" download="Hari_Rajan_N_Resume.pdf" className="rm-btn rm-btn-primary" title="Download PDF">
+              <a href={process.env.NEXT_PUBLIC_RESUME_URL} download="Hari_Rajan_N_Resume.pdf" className="rm-btn rm-btn-primary" title="Download PDF">
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2">
                   <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
                   <polyline points="7 10 12 15 17 10" />
@@ -1775,13 +1775,13 @@ export default function HomePage() {
             {resumeOpen && (
               <iframe
                 id="resume-frame"
-                src="/resume.pdf#toolbar=1&navpanes=0&scrollbar=1"
+                src={`${process.env.NEXT_PUBLIC_RESUME_URL}#toolbar=1&navpanes=0&scrollbar=1`}
                 title="Hari Rajan N Resume Preview"
                 className="resume-frame"
               />
             )}
             <div className="resume-fallback-bar">
-              <a href="/resume.pdf" target="_blank" rel="noopener noreferrer" className="fallback-link">Open full résumé (2 pages)</a>
+              <a href={process.env.NEXT_PUBLIC_RESUME_URL} target="_blank" rel="noopener noreferrer" className="fallback-link">Open full résumé (2 pages)</a>
               <span className="divider">&bull;</span>
               <a href="/resume-backend.pdf" target="_blank" rel="noopener noreferrer" className="fallback-link">One-page backend résumé</a>
             </div>
