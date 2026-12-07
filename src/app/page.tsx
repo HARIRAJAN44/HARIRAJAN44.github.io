@@ -120,7 +120,7 @@ const PROJECTS: ProjectItem[] = [
       "Local-first desktop and web application for interview preparation that runs offline with local LLMs (Ollama/llama.cpp), simulating 5 rounds: Aptitude, Coding, GD, HR, and Technical.",
     tags: ["TypeScript", "Ollama", "Local LLM", "Interview Prep"],
     githubUrl: "https://github.com/HARIRAJAN44/local_interview_ai",
-    liveUrl: "https://harirajan44.github.io/local_interview_ai/",
+    liveUrl: "https://harirajan.site/local_interview_ai/",
     liveLabel: "Live Site",
   },
   {
@@ -132,7 +132,7 @@ const PROJECTS: ProjectItem[] = [
       "Full-stack freelancing platform connecting Indian freelancers with employers using rule-based AI matching, role-based authentication, and project management.",
     tags: ["React", "Node.js", "Express", "MongoDB", "Tailwind CSS"],
     githubUrl: "https://github.com/HARIRAJAN44/indiafreelancing",
-    liveUrl: "https://harirajan44.github.io/indiafreelancing/",
+    liveUrl: "https://harirajan.site/indiafreelancing/",
     liveLabel: "Live Site",
   },
   {
@@ -144,6 +144,8 @@ const PROJECTS: ProjectItem[] = [
       "Full-stack Contact and Credential Management System built with React, Vite, Tailwind CSS, Django REST Framework, SimpleJWT, and MySQL 8.0 featuring AES-256-GCM encrypted credential storage.",
     tags: ["React", "Django", "MySQL 8.0", "AES-256-GCM", "JWT"],
     githubUrl: "https://github.com/HARIRAJAN44/contact-credential-management-system",
+    liveUrl: "https://harirajan.site/contact-credential-management-system/",
+    liveLabel: "Live Site",
   },
   {
     id: "p-micer",
@@ -187,7 +189,7 @@ const PROJECTS: ProjectItem[] = [
       "Temporary cross-device file drop that works over local networks without internet and creates temporary public links via Cloudflare tunnel for instant transmitter-to-receiver sharing.",
     tags: ["JavaScript", "Node.js", "Cloudflare Tunnel", "LAN"],
     githubUrl: "https://github.com/HARIRAJAN44/easy-drop",
-    liveUrl: "https://harirajan44.github.io/easy-drop/",
+    liveUrl: "https://harirajan.site/easy-drop/",
     liveLabel: "Live UI",
   },
   {
@@ -209,7 +211,7 @@ const PROJECTS: ProjectItem[] = [
       "API service and platform for detecting AI-generated and manipulated images on social media, providing multi-stage probabilistic forensic analysis to improve digital media authenticity.",
     tags: ["Python", "Django / REST", "React", "Deep Learning", "Forensics"],
     githubUrl: "https://github.com/HARIRAJAN44/deep_guard",
-    liveUrl: "https://harirajan44.github.io/deep_guard/",
+    liveUrl: "https://harirajan.site/deepguard/",
     liveLabel: "Live Site",
   },
   {
@@ -231,7 +233,7 @@ const PROJECTS: ProjectItem[] = [
       "Production-grade, responsive web dashboard for academies and university competitive programming clubs to automatically monitor and verify student participation in official LeetCode Weekly Contests.",
     tags: ["JavaScript", "LeetCode GraphQL", "GitHub Pages", "Dashboard"],
     githubUrl: "https://github.com/HARIRAJAN44/leetcode-monitoring",
-    liveUrl: "https://harirajan44.github.io/leetcode-monitoring/",
+    liveUrl: "https://harirajan.site/leetcode-monitoring/",
     liveLabel: "Live Site",
   },
   {
@@ -243,6 +245,8 @@ const PROJECTS: ProjectItem[] = [
       "Next.js and TypeScript utility built to automatically push and sync public repositories to your GitHub account with streamlined workflow automation.",
     tags: ["TypeScript", "Next.js", "GitHub Automation"],
     githubUrl: "https://github.com/HARIRAJAN44/auto_push",
+    liveUrl: "https://harirajan.site/auto_push/",
+    liveLabel: "Live Site",
   },
 ];
 
