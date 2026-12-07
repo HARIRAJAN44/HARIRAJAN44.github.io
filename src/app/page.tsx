@@ -1781,9 +1781,9 @@ export default function HomePage() {
               />
             )}
             <div className="resume-fallback-bar">
-              <a href="/resume.pdf" target="_blank" rel="noopener noreferrer" className="fallback-link">Open one-page résumé</a>
+              <a href="/resume.pdf" target="_blank" rel="noopener noreferrer" className="fallback-link">Open full résumé (2 pages)</a>
               <span className="divider">&bull;</span>
-              <a href="/resume-full.pdf" target="_blank" rel="noopener noreferrer" className="fallback-link">Full résumé with all seven demos (2 pages)</a>
+              <a href="/resume-backend.pdf" target="_blank" rel="noopener noreferrer" className="fallback-link">One-page backend résumé</a>
             </div>
           </div>
         </div>
