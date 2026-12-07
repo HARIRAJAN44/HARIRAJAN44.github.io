@@ -1781,10 +1781,9 @@ export default function HomePage() {
               />
             )}
             <div className="resume-fallback-bar">
-              <span>Can&apos;t view PDF preview inside browser?</span>
-              <a href="/resume.pdf" target="_blank" rel="noopener noreferrer" className="fallback-link">Open PDF in new tab</a>
+              <a href="/resume.pdf" target="_blank" rel="noopener noreferrer" className="fallback-link">Open one-page résumé</a>
               <span className="divider">&bull;</span>
-              <a href="/resume.pdf" download="Hari_Rajan_N_Resume.pdf" className="fallback-link">Download PDF</a>
+              <a href="/resume-full.pdf" target="_blank" rel="noopener noreferrer" className="fallback-link">Full résumé with all seven demos (2 pages)</a>
             </div>
           </div>
         </div>
