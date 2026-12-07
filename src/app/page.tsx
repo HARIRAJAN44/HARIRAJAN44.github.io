@@ -235,7 +235,7 @@ const PROJECTS: ProjectItem[] = [
     title: "DeepGuard — AI Deepfake Identification",
     description:
       "Inspects image provenance and EXIF metadata, then combines evidence from five TensorFlow models to estimate whether an image was generated or manipulated. VeriGram shows how the assessment appears in a social feed.",
-    tags: ["Python", "Django / REST", "React", "Deep Learning", "Forensics"],
+    tags: ["Python", "FastAPI", "React", "TensorFlow", "Forensics"],
     githubUrl: "https://github.com/HARIRAJAN44/deep_guard",
     liveUrl: "https://harirajan.site/deepguard/",
     liveLabel: "Live Site",
