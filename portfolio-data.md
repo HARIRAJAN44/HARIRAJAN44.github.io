@@ -14,6 +14,8 @@
 
 **GitHub:** https://github.com/harirajan44
 
+**Portfolio:** https://harirajan.site/
+
 ---
 
 ## Professional Summary
@@ -49,6 +51,8 @@ Passionate Python Programmer and Backend Web Developer with hands-on experience 
 * Python
 * JavaScript
 * C
+* TypeScript
+* Java
 
 ### Backend & Database
 
@@ -57,12 +61,21 @@ Passionate Python Programmer and Backend Web Developer with hands-on experience 
 * PHP
 * MySQL
 * REST APIs
+* Django and Django REST Framework
+* Node.js and MongoDB
+* Cloudflare Workers and Durable Objects
 
 ### Web Development
 
 * HTML
 * CSS
 * JavaScript
+* React and Next.js
+
+### Mobile and AI
+
+* Android and React Native
+* TensorFlow and PyTorch
 
 ### Networking
 
@@ -106,6 +119,25 @@ Passionate Python Programmer and Backend Web Developer with hands-on experience 
 ---
 
 # Projects
+
+## Published project pages
+
+* [DeepGuard](https://harirajan.site/deepguard/)
+* [Easy Drop](https://harirajan.site/easy-drop/)
+* [Keystone CCMS](https://harirajan.site/contact-credential-management-system/)
+* [Auto Push](https://harirajan.site/auto_push/)
+* [IndiaFreelancing](https://harirajan.site/indiafreelancing/)
+* [Local Interview AI](https://harirajan.site/local_interview_ai/)
+* [LeetCode Academy Monitor](https://harirajan.site/leetcode-monitoring/)
+
+## Additional repositories
+
+* [VeriGram](https://github.com/HARIRAJAN44/verigram) — A social feed that sends uploaded images to DeepGuard. Readers can inspect the assessment, confidence score, and supporting evidence on a post.
+* [AI Study Room](https://github.com/HARIRAJAN44/ai-study-room) — An Android app where friends answer the same interview question on a shared timer, compare rubric scores, and review topics to practice.
+* [Mobile Application Development Lab](https://github.com/HARIRAJAN44/MAD_LAB) — Ten Java exercises for Android, including a sensor service, XML and JSON parsing, text-to-speech, and a Google Maps activity.
+* [MICER](https://github.com/HARIRAJAN44/micrr) — Android live microphone for a Bluetooth speaker.
+* [LeetCode Contest Validator](https://github.com/HARIRAJAN44/leetcode-validator) — On-device weekly contest tracking from Excel rosters.
+* [Audit Analytics](https://github.com/HARIRAJAN44/Audit-Analytics-Red-Flag-Detection-System) — Python pipeline for flagging anomalies in transaction data.
 
 ## Automatic Rotating Display for Smart Advertising
 

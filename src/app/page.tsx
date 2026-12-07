@@ -24,7 +24,7 @@ const SCREEN_DATA: Record<ScreenKey, { title: string; desc: string; status: stri
   },
   p: {
     title: "Selected Projects",
-    desc: "13+ GitHub & engineering projects with live links, APKs & AI research.",
+    desc: "Explore web demos, Android apps, image forensics, and engineering research.",
     status: "PROJECTS [●]",
   },
   o1: {
@@ -95,12 +95,39 @@ interface ProjectItem {
   title: string;
   description: string;
   tags: string[];
-  githubUrl: string;
+  githubUrl?: string;
   liveUrl?: string;
   liveLabel?: string;
 }
 
 const PROJECTS: ProjectItem[] = [
+  {
+    id: "p-verigram",
+    cats: ["web", "ai"],
+    badge: "Social feed with image forensics",
+    title: "VeriGram",
+    description: "A social feed that sends uploaded images to DeepGuard. Readers can inspect the assessment, confidence score, and supporting evidence on a post.",
+    tags: ["React", "Django", "MySQL"],
+    githubUrl: "https://github.com/HARIRAJAN44/verigram",
+  },
+  {
+    id: "p-ai-study-room",
+    cats: ["mobile", "ai"],
+    badge: "Collaborative interview practice",
+    title: "AI Study Room",
+    description: "An Android app where friends answer the same interview question on a shared timer, compare rubric scores, and review topics to practice.",
+    tags: ["React Native", "TypeScript", "Cloudflare Workers", "Durable Objects"],
+    githubUrl: "https://github.com/HARIRAJAN44/ai-study-room",
+  },
+  {
+    id: "p-MAD_LAB",
+    cats: ["mobile"],
+    badge: "Android lab exercises",
+    title: "Mobile Application Development Lab",
+    description: "Ten Java exercises for Android, including a sensor service, XML and JSON parsing, text-to-speech, and a Google Maps activity.",
+    tags: ["Java", "Android"],
+    githubUrl: "https://github.com/HARIRAJAN44/MAD_LAB",
+  },
   {
     id: "p-deepfake",
     cats: ["ai"],
@@ -186,7 +213,7 @@ const PROJECTS: ProjectItem[] = [
     badge: "LAN & Tunnel File Sharing",
     title: "Easy Drop (LAN Drop) — Local & Public File Drop",
     description:
-      "Temporary cross-device file drop that works over local networks without internet and creates temporary public links via Cloudflare tunnel for instant transmitter-to-receiver sharing.",
+      "Share temporary files across a local network or through a public tunnel. The web interface connects to a running Easy Drop server for transfers.",
     tags: ["JavaScript", "Node.js", "Cloudflare Tunnel", "LAN"],
     githubUrl: "https://github.com/HARIRAJAN44/easy-drop",
     liveUrl: "https://harirajan.site/easy-drop/",
@@ -200,7 +227,6 @@ const PROJECTS: ProjectItem[] = [
     description:
       "IoT-based smart advertising display that automatically rotates toward nearby users using motion detection sensors to improve advertisement visibility in retail environments.",
     tags: ["IoT", "Motion Sensors", "Embedded Systems", "Hardware"],
-    githubUrl: "https://github.com/harirajan44",
   },
   {
     id: "p-deepguard",
@@ -208,7 +234,7 @@ const PROJECTS: ProjectItem[] = [
     badge: "AI / Deep Learning Platform",
     title: "DeepGuard — AI Deepfake Identification",
     description:
-      "API service and platform for detecting AI-generated and manipulated images on social media, providing multi-stage probabilistic forensic analysis to improve digital media authenticity.",
+      "Inspects image provenance and EXIF metadata, then combines evidence from five TensorFlow models to estimate whether an image was generated or manipulated. VeriGram shows how the assessment appears in a social feed.",
     tags: ["Python", "Django / REST", "React", "Deep Learning", "Forensics"],
     githubUrl: "https://github.com/HARIRAJAN44/deep_guard",
     liveUrl: "https://harirajan.site/deepguard/",
@@ -966,7 +992,7 @@ export default function HomePage() {
                     <div className="ticker-item"><span className="dot">&bull;</span> <span className="accent">CCNA CERTIFIED</span> &bull; Cisco Networking Academy</div>
                     <div className="ticker-item"><span className="dot">&bull;</span> <span className="accent">1ST PLACE CODE DEBUGGING</span> &bull; NISCOM 2.0 &amp; IFET</div>
                     <div className="ticker-item"><span className="dot">&bull;</span> <span className="accent">HACKERRANK GOLD STAR</span> &bull; Python Problem Solving</div>
-                    <div className="ticker-item"><span className="dot">&bull;</span> <span className="accent">15+ GITHUB REPOSITORIES</span> &bull; Live Web &amp; Mobile Apps</div>
+                    <div className="ticker-item"><span className="dot">&bull;</span> <span className="accent">{PROJECTS.length} FEATURED PROJECTS</span> &bull; Web, mobile &amp; research</div>
                   </React.Fragment>
                 ))}
               </div>
@@ -984,10 +1010,10 @@ export default function HomePage() {
             <div className="fi">
               <div className="card about-card">
                 <p className="about-text">
-                  Passionate Python Programmer and Backend Web Developer with hands-on experience building scalable web applications using React, Django, MySQL, and PHP. Skilled in designing and integrating RESTful APIs, database management, responsive web development, and debugging.
+                  I build Python backends and the interfaces that use them. In DeepGuard, a forensic API checks an image’s provenance, metadata, and visual patterns. In VeriGram, a Django backend calls that API and shows its findings alongside the original post.
                 </p>
                 <p className="about-text">
-                  Proficient in React, HTML, CSS, and JavaScript, with practical experience using Git and GitHub for version control, alongside cross-platform mobile apps (Flutter &amp; React Native) and AI/Deep Learning research. Strong problem-solving, logical reasoning, and debugging abilities, focused on writing clean, maintainable, and efficient code.
+                  I also build tools for learning. AI Study Room lets friends practice interviews together on Android. LeetCode Contest Validator reads a class roster from Excel, checks weekly contest participation, and exports the results from the phone.
                 </p>
                 <div className="fpills">
                   <span className="fpill" style={{ borderColor: "rgba(6,182,212,0.4)", color: "#22d3ee", background: "rgba(6,182,212,0.1)" }}>&#x26A1; Python Developer</span>
@@ -1020,8 +1046,8 @@ export default function HomePage() {
                     <line x1="9" y1="21" x2="9" y2="9" />
                   </svg>
                 </div>
-                <div className="scard-v">15<span>+</span></div>
-                <div className="scard-l">GitHub Repos<br />Web, Mobile &amp; AI/ML</div>
+                <div className="scard-v">{PROJECTS.length}</div>
+                <div className="scard-l">Featured Projects<br />Web, Mobile &amp; AI/ML</div>
               </div>
               <div className="card scard">
                 <div className="scard-icon-wrap">
@@ -1118,6 +1144,8 @@ export default function HomePage() {
                 <span className="stag highlight">&#9889; MySQL</span>
                 <span className="stag highlight">&#9889; REST APIs</span>
                 <span className="stag">Django REST Framework</span>
+                <span className="stag">FastAPI</span>
+                <span className="stag">Cloudflare Workers</span>
                 <span className="stag">PHP</span>
                 <span className="stag">Node.js</span>
                 <span className="stag">MongoDB</span>
@@ -1158,6 +1186,7 @@ export default function HomePage() {
               <div className="stags">
                 <span className="stag highlight">&#9889; Deep Learning</span>
                 <span className="stag">PyTorch</span>
+                <span className="stag">TensorFlow</span>
                 <span className="stag">Computer Vision</span>
                 <span className="stag">Semantic Communication</span>
                 <span className="stag">Local LLMs (Ollama)</span>
@@ -1291,12 +1320,14 @@ export default function HomePage() {
                   ))}
                 </div>
                 <div className="plinks">
-                  <a href={proj.githubUrl} target="_blank" rel="noopener noreferrer" className="ghbtn">
-                    <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor">
-                      <path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.295 24 12c0-6.63-5.37-12-12-12" />
-                    </svg>
-                    GitHub &rarr;
-                  </a>
+                  {proj.githubUrl && (
+                    <a href={proj.githubUrl} target="_blank" rel="noopener noreferrer" className="ghbtn">
+                      <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.295 24 12c0-6.63-5.37-12-12-12" />
+                      </svg>
+                      GitHub &rarr;
+                    </a>
+                  )}
                   {proj.liveUrl && (
                     <a href={proj.liveUrl} target="_blank" rel="noopener noreferrer" className="ghbtn live">
                       <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4">

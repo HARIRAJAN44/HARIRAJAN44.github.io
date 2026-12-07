@@ -21,6 +21,8 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://harirajan.site/"),
+  alternates: { canonical: "/" },
   title: "Hari Rajan N — Python Programmer & Backend Web Developer | The Portfolio Console",
   description:
     "Hari Rajan N — Python Programmer, Backend Web Developer, and B.E. CSE Student (IFET College of Engineering). Building RESTful APIs, full-stack web & mobile apps, and AI/ML systems.",
@@ -40,6 +42,7 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "Hari Rajan N" }],
   openGraph: {
+    url: "https://harirajan.site/",
     title: "Hari Rajan N — Python Programmer & Backend Web Developer | The Portfolio Console",
     description:
       "Interactive retro-futuristic portfolio console. Python Programmer & Backend Web Developer building REST APIs, full-stack apps, and AI/ML systems.",
