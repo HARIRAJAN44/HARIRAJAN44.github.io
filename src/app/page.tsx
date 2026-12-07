@@ -1781,9 +1781,7 @@ export default function HomePage() {
               />
             )}
             <div className="resume-fallback-bar">
-              <a href={process.env.NEXT_PUBLIC_RESUME_URL} target="_blank" rel="noopener noreferrer" className="fallback-link">Open full résumé (2 pages)</a>
-              <span className="divider">&bull;</span>
-              <a href="/resume-backend.pdf" target="_blank" rel="noopener noreferrer" className="fallback-link">One-page backend résumé</a>
+              <a href={process.env.NEXT_PUBLIC_RESUME_URL} target="_blank" rel="noopener noreferrer" className="fallback-link">Open one-page résumé in a new tab</a>
             </div>
           </div>
         </div>
