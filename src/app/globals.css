@@ -1,4 +1,5 @@
 :root {
+  --font-inter: "Inter Variable"; --font-space-grotesk: "Space Grotesk Variable"; --font-jetbrains-mono: "JetBrains Mono Variable";
   color-scheme: dark;
   --bg: #171816; --panel: #1e1f1c; --paper: #f1efe6; --muted: #b5b5a9;
   --rule: #42433b; --accent: #ff8558;
