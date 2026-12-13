@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Inter, JetBrains_Mono, Space_Grotesk } from "next/font/google";
 import "./globals.css";
+import { Header, Footer } from "@/components/SiteFrame";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -23,7 +24,7 @@ const jetbrainsMono = JetBrains_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL("https://harirajan.site/"),
   alternates: { canonical: "/" },
-  title: "Hari Rajan N — Python Programmer & Backend Web Developer | The Portfolio Console",
+  title: "Hari Rajan N — Python Programmer & Backend Web Developer",
   description:
     "Hari Rajan N — Python Programmer, Backend Web Developer, and B.E. CSE Student (IFET College of Engineering). Building RESTful APIs, full-stack web & mobile apps, and AI/ML systems.",
   keywords: [
@@ -43,9 +44,9 @@ export const metadata: Metadata = {
   authors: [{ name: "Hari Rajan N" }],
   openGraph: {
     url: "https://harirajan.site/",
-    title: "Hari Rajan N — Python Programmer & Backend Web Developer | The Portfolio Console",
+    title: "Hari Rajan N — Python Programmer & Backend Web Developer",
     description:
-      "Interactive retro-futuristic portfolio console. Python Programmer & Backend Web Developer building REST APIs, full-stack apps, and AI/ML systems.",
+      "Explore Hari Rajan N’s software projects, from image forensics and Django APIs to tools for tracking coding contests.",
     type: "website",
   },
 };
@@ -58,7 +59,9 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={`${inter.variable} ${spaceGrotesk.variable} ${jetbrainsMono.variable}`}>
+        <Header />
         {children}
+        <Footer />
       </body>
     </html>
   );

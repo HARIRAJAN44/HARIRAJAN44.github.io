@@ -10,6 +10,7 @@ const resumeRevision = createHash("sha256")
 
 const nextConfig: NextConfig = {
   output: 'export',
+  trailingSlash: true,
   env: {
     NEXT_PUBLIC_RESUME_URL: `/resume.pdf?v=${resumeRevision}`,
   },
