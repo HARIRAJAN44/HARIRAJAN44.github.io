@@ -1,3 +1,4 @@
+import Desk from "@/components/studio/Desk";
 import Image from "next/image";
 import Link from "next/link";
 import ProjectDisks from "@/components/ProjectDisks";
@@ -5,7 +6,8 @@ import { ResumeButton } from "@/components/PortfolioControls";
 
 export default function HomePage() {
   return <main id="main">
-    <section className="wrap personal-hero" aria-labelledby="intro">
+    <section className="home-desk" aria-label="Interactive 3D desk"><Desk /></section>
+    <section id="about" className="wrap personal-hero" aria-labelledby="intro">
       <div className="hero-identity">
         <a className="hero-portrait" href="https://github.com/HARIRAJAN44" aria-label="Hari Rajan N on GitHub">
           <Image src="/work/github-avatar.webp" alt="Hari Rajan N" width={460} height={460} sizes="(max-width: 690px) 84px, 176px" priority />

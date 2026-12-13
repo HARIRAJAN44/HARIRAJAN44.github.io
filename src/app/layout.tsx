@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { Inter, JetBrains_Mono, Space_Grotesk } from "next/font/google";
 import "./globals.css";
+import "./studio.css";
+import Modes from "@/components/studio/Modes";
 import { Header, Footer } from "@/components/SiteFrame";
 
 const inter = Inter({
@@ -60,6 +62,7 @@ export default function RootLayout({
     <html lang="en">
       <body className={`${inter.variable} ${spaceGrotesk.variable} ${jetbrainsMono.variable}`}>
         <Header />
+        <Modes />
         {children}
         <Footer />
       </body>
