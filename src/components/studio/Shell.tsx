@@ -1,5 +1,6 @@
 "use client";
 
+import { profiles } from "@/lib/profiles";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { useRouter } from "next/navigation";
 import { Maximize2, Minimize2, Terminal } from "lucide-react";
@@ -62,8 +63,7 @@ const groups = {
     "cat resume.pdf",
     "projects",
     "run deepguard",
-    "open github",
-    "open linkedin",
+    ...profiles.map(({ name }) => "open " + name.toLowerCase()),
     "os",
     "desk",
     "home",
@@ -172,6 +172,9 @@ export default function Shell({
     }
     const [verb, ...rest] = command.split(" ");
     const arg = rest.join(" ").replace(/^~?\//, "").replace(/\/$/, "");
+    const profile = verb === "open"
+      ? profiles.find(({ name }) => name.toLowerCase() === arg)
+      : undefined;
     let output: ReactNode = Object.hasOwn(info, command) ? info[command] : null;
     const append = (result: ReactNode) =>
       setEntries((old) => [...old.slice(-99), { command, output: result }]);
@@ -234,6 +237,11 @@ export default function Shell({
           <a href="mailto:harirajan.n2005@gmail.com">
             harirajan.n2005@gmail.com ↗
           </a>
+          {profiles.map(({ name, url }) => (
+            <a key={name} href={url} target="_blank" rel="noreferrer">
+              {"\n"}{name} ↗
+            </a>
+          ))}
         </>
       );
     else if (command === "shutdown") {
@@ -281,11 +289,8 @@ export default function Shell({
           </a>
         );
       } else router.push("/projects/#" + project.id);
-    } else if (command === "open github" || command === "open linkedin") {
-      const url =
-        arg === "github"
-          ? "https://github.com/HARIRAJAN44"
-          : "https://linkedin.com/in/harirajan44";
+    } else if (profile) {
+      const { url } = profile;
       window.open(url, "_blank", "noopener,noreferrer");
       output = (
         <a href={url} target="_blank" rel="noreferrer">

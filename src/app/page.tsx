@@ -1,3 +1,4 @@
+import { profiles } from "@/lib/profiles";
 import Desk from "@/components/studio/Desk";
 import Image from "next/image";
 import Link from "next/link";
@@ -37,6 +38,10 @@ export default function HomePage() {
       </div><p className="home-tools"><strong>Tools I use</strong> Python, Django, FastAPI, React, MySQL, and Git.</p>
     </section>
     <section id="contact" className="contact"><div className="wrap contact-inner"><div><p className="eyebrow"><i />Contact</p><h2>Get in touch<span>.</span></h2><p>I’m open to Python, backend, and full-stack developer roles.</p></div><div><a className="mail" href="mailto:harirajan.n2005@gmail.com">harirajan.n2005@gmail.com ↗</a>
-      <div className="links"><a href="https://github.com/HARIRAJAN44">GitHub ↗</a><a href="https://linkedin.com/in/harirajan44">LinkedIn ↗</a><a href={process.env.NEXT_PUBLIC_RESUME_URL} download="Hari_Rajan_N_Resume.pdf">Download resume ↓</a></div><ResumeButton /></div></div></section>
+      <div className="links">
+        {profiles.map(({ name, url }) => (
+          <a key={name} href={url}>{name} ↗</a>
+        ))}
+        <a href={process.env.NEXT_PUBLIC_RESUME_URL} download="Hari_Rajan_N_Resume.pdf">Download resume ↓</a></div><ResumeButton /></div></div></section>
   </main>;
 }

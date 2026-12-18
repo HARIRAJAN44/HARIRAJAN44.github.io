@@ -14,6 +14,10 @@
 
 **GitHub:** https://github.com/harirajan44
 
+**LeetCode:** https://leetcode.com/u/harirajan44/
+
+**HackerRank:** https://www.hackerrank.com/profile/harirajan1507
+
 **Portfolio:** https://harirajan.site/
 
 ---

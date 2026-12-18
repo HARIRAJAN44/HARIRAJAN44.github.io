@@ -1,4 +1,5 @@
 "use client";
+import { profiles } from "@/lib/profiles";
 import { useState, useEffect, useRef, type ReactNode } from "react";
 import {
   Folder,
@@ -365,7 +366,9 @@ export default function Desktop() {
                       <a href="mailto:harirajan.n2005@gmail.com">
                         Email Hari ↗
                       </a>
-                      <a href="https://github.com/HARIRAJAN44">GitHub ↗</a>
+                      {profiles.map(({ name, url }) => (
+                        <a key={name} href={url}>{name} ↗</a>
+                      ))}
                       <Link href="/#contact">All contacts →</Link>
                     </div>
                   ) : (
