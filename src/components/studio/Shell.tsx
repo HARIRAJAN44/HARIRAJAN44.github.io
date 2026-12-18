@@ -18,9 +18,9 @@ const info: Record<string, string> = {
   experience:
     "AAHA Solutions · Web Developer Intern · December 2024\nContact and credential management, cross-browser testing and documentation.",
   achievements:
-    "First place · Code Debugging, Pixel Doodle, Code Relay & Battle of Brains\nSecond place · Strobe 2K24 Code Debugging",
+    "First place · Quantum Shield, Market Bulls, ProCoder, Thinkora, Code Debugging, Pixel Doodle, Code Relay & Battle of Brains\nSecond place · Strobe 2K24 Code Debugging\nFinalist · Debug Mania at JIGYASA 2025",
   certifications:
-    "Cisco CCNA · HackerRank Python and Problem Solving · NPTEL Java, Python for Data Science and Cloud Computing",
+    "Wipro TalentNext · Java Full Stack Development (2026)\nCisco CCNA · CCNA: Introduction to Networks · HackerRank Python and Problem Solving · NPTEL Java, Python for Data Science and Cloud Computing",
   "git log":
     "2025   NPTEL · Java and Python for Data Science\n2024   Web developer internship · AAHA Solutions\n2023   Started B.E. Computer Science and Engineering",
   coffee:

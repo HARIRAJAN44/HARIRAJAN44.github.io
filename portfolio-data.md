@@ -182,19 +182,37 @@ The work explores vision-centered communication approaches where meaningful visu
 
 # Achievements
 
-## Coding & Debugging Competitions
+## Competition results
 
-* **1st Place** — Code Debugging, NISCOM 2.0, Mailam Engineering College
-* **1st Place** — Pixel Doodle, Techidoodle 2K25, Sri Ramanujar Engineering College
-* **1st Place** — Code Relay & Battle of Brains, IFET College of Engineering
-* **2nd Place** — Code Debugging, Strobe 2K24, Annamalai University
+* **1st Place** — Quantum Shield, ISTE Student Chapter · IFET College of Engineering · 27 Aug 2026
+* **1st Place** — Market Bulls, VIBEZ ’26 · IFET College of Engineering · Apr 2026
+* **1st Place** — ProCoder, ISTE Student Chapter · IFET College of Engineering · 17 Feb 2026
+* **1st Place** — Thinkora ’26, Department of Computer Science and Engineering · IFET College of Engineering
+* **1st Place** — Pixel Doodle · ₹2,000, Techidoodle 2K25 · Sri Ramanujar Engineering College · 28 Mar 2025
+* **1st Place** — Code Debugging, NISCOM 2.0 · Mailam Engineering College
+* **1st Place** — Code Relay 2K25, IFET College of Engineering · 10 Mar 2025
+* **1st Place** — Battle of Brains, IFET College of Engineering
+* **2nd Place** — Code Debugging, Strobe 2K24 · Annamalai University
 
 ## Hackathons
 
-Participated in 24-hour hackathons including:
+* HTGE Technologies hackathon — 3 Sep 2026
+* HackIndia · South India Spark-3 — Web3 and AI · Mailam Engineering College · 13–14 Mar 2026
+* Neurathon ’26 — 30 hours · New Prince Shri Bhavani College of Engineering & Technology · 9–10 Feb 2026
+* IFET Hack Warriors ’26 — 24 hours · IFET College of Engineering · 23–24 Jan 2026
+* Hackoholics 5.0 — 24 hours · St. Joseph’s Institute of Technology
+* Hack-a-Tank 2.0 — 24 hours · SRM Valliammai Engineering College
 
-* Hackoholics 5.0 — St. Joseph's Institute of Technology
-* Hack-a-Tank 2.0 — SRM Valliammai Engineering College
+## Campus activities
+
+* CodeFest ’26 — I served as a student organizer for the CSI Student Chapter at IFET College of Engineering on 6 April 2026.
+* Technovation 2K25 — I presented a paper, took part in the project expo and attended a workshop at Mailam Engineering College on 27 September 2025.
+* Security Tools in Linux — I attended the ISTE Student Chapter workshop at IFET College of Engineering on 26 September 2025.
+* Visual Insights — I attended a workshop on data storytelling with Python and Tableau at IFET College of Engineering on 29 April 2025.
+* JIGYASA 2025 — I reached the Debug Mania finals and competed in Code Golf at Puducherry Technological University on 10–11 April 2025.
+* Tech Expo · Deep Fake — I presented my image authenticity project “Deep Fake” at Idhaya Engineering College for Women on 9 April 2025. I later explored the same question in DeepGuard.
+* Techidoodle 2K25 — I also competed in Cipher Doodle at Sri Ramanujar Engineering College on 28 March 2025.
+* DeepGuard · PiBi — I registered our AI image authenticity and deepfake detection project for the PiBi Open Intelligence Student Project Awards 2026.
 
 ## Other Achievements
 
@@ -205,6 +223,8 @@ Participated in 24-hour hackathons including:
 
 # Certifications
 
+* Wipro TalentNext — Java Full Stack Development, Digital Skills Readiness Program, July–October 2026
+* [CCNA: Introduction to Networks](https://www.credly.com/badges/1c3a7a9b-effb-4c1b-80e6-68525cedbda1/linked_in?t=sy7wo6) — Cisco Networking Academy
 * Cisco Certified Network Associate (CCNA) — Cisco Networking Academy, 2024
 * Python Certification — HackerRank, January 10, 2025
 * Problem Solving Certification — HackerRank, October 2, 2024

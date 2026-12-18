@@ -377,6 +377,8 @@ export default function Desktop() {
                         "education",
                         "internship",
                         "awards",
+                        "hackathons",
+                        "activities",
                         "certifications",
                       ].map((x) => (
                         <a key={x} href={"/academics/#" + x}>

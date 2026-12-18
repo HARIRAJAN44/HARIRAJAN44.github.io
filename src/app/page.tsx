@@ -35,7 +35,9 @@ export default function HomePage() {
         <article><p className="record-date">December 2024 · Pondicherry</p><h3>Web Developer Intern</h3>
           <p className="record-detail">AAHA Solutions</p><p>I worked on a contact and credential management system, tested it across browsers, and documented changes for the team.</p>
           <Link href="/academics/#internship" className="text-link">Experience details ↗</Link></article>
-      </div><p className="home-tools"><strong>Tools I use</strong> Python, Django, FastAPI, React, MySQL, and Git.</p>
+      </div>
+      <p className="home-tools"><strong>Wipro TalentNext</strong> I completed the Java Full Stack Development program in October 2026. <Link className="text-link" href="/academics/#certifications">View certifications ↗</Link></p>
+      <p className="home-tools"><strong>Tools I use</strong> Python, Django, FastAPI, React, MySQL, and Git.</p>
     </section>
     <section id="contact" className="contact"><div className="wrap contact-inner"><div><p className="eyebrow"><i />Contact</p><h2>Get in touch<span>.</span></h2><p>I’m open to Python, backend, and full-stack developer roles.</p></div><div><a className="mail" href="mailto:harirajan.n2005@gmail.com">harirajan.n2005@gmail.com ↗</a>
       <div className="links">
